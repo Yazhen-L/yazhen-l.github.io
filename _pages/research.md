@@ -135,24 +135,25 @@ Large language models (LLMs) often receive ambiguous questions. Directly answeri
 
 ### My Work
 
-My work has focused on:
+My work has focused on four components:
+
 1. **Clarification-Need Filtering and Data Preparation**
 
-I developed a staged pipeline to identify questions that genuinely require clarification, exclude cases that can be answered without resolving an ambiguity, retain examples centered on a single missing semantic dimension, and structure the remaining questions for subsequent analyses.
+   I developed a staged pipeline to identify questions that genuinely require clarification, exclude cases that can be answered without resolving an ambiguity, retain examples centered on a single missing semantic dimension, and structure the remaining questions for subsequent analyses.
 
-2. **Regional Temperature Baskets and Their Potential to Explain Differences in Economic Exposure (e.g., Basis Risk)**
+2. **LLM Internal Representations and Activation Patterns**
 
-I recorded model's different hidden representations and evaluated whether the resulting representations were sufficiently stable and distinguishable.
+   I recorded different hidden representations of the model and evaluated whether the resulting representations were sufficiently stable and distinguishable.
 
 3. **Controlled Activation-Steering Experiments**
 
-I designed and implemented multiple intervention designs to study how activation steering changes clarification behavior.
-   
+   I designed and implemented multiple intervention designs to study how activation steering changes clarification behavior.
+
 4. **Response Evaluation and Result Review**
 
-I developed an evaluation framework to systematically assess the quality and reliability of clarification behavior across steering experiments.
+   I developed an evaluation framework to systematically assess the quality and reliability of clarification behavior across steering experiments.
 
-<small><sup>1</sup> Dataset and source code will be available upon request.</small>
+<small><sup>1</sup> The dataset and source code will be made available upon request.</small>
 
 ### Current Progress
 
