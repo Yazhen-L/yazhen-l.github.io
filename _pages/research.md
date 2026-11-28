@@ -7,6 +7,39 @@ nav_order: 1
 ---
 
 <style>
+.research-overview {
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+details {
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+}
+
+details > summary {
+  display: block;
+  margin-bottom: 2.5rem;
+  cursor: pointer;
+  color: #000000 !important;
+  font-family: "Times New Roman", Times, serif !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+  
+body main a,
+body main a:link,
+body main a:visited,
+body main a:hover,
+body main a:active {
+  color: #000000 !important;
+  text-decoration-line: underline !important;
+  text-decoration-color: #000000 !important;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+  
 details {
   margin-top: 1.5rem;
   margin-bottom: 3rem;
@@ -81,6 +114,9 @@ Write a short explanation of the research question, the motivation, your role, m
 <hr class="research-divider">
 
 ## Temperature Measurement, Index Construction, and Electricity-Market Risk in ERCOT
+
+<p class="research-overview">
+Weather variation can affect electricity demand and create financial exposure that cannot be fully hedged through electricity prices alone. This project studies how temperature measurements and regional Heating Degree Day (HDD) and Cooling Degree Day (CDD) index construction affect electricity-market risk in Texas ERCOT.</p>
 
 **Role:** Researcher<br>
 **Period:** October 2025 – Present<br>
