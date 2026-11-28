@@ -6,27 +6,30 @@ nav: true
 nav_order: 1
 ---
 
+
 <style>
+/* Research page overview */
 .research-overview {
   margin-top: 1.5rem;
   margin-bottom: 2.5rem;
   line-height: 1.6;
 }
 
+/* Expandable research details */
 details {
   margin-top: 2rem;
   margin-bottom: 3rem;
 }
 
-/* Keep the original expandable triangle */
 details > summary {
   display: list-item !important;
   list-style: disclosure-closed !important;
   margin-bottom: 2.5rem;
   cursor: pointer;
-  color: #000000 !important;
+  color: var(--global-text-color, currentColor) !important;
   font-family: "Times New Roman", Times, serif !important;
   text-decoration: underline;
+  text-decoration-color: currentColor !important;
   text-underline-offset: 3px;
 }
 
@@ -35,40 +38,43 @@ details[open] > summary {
 }
 
 details > summary::marker {
-  color: #000000 !important;
+  color: var(--global-text-color, currentColor) !important;
 }
 
-/* Black underlined links inside the page content */
+details > summary:hover {
+  color: var(--global-text-color, currentColor) !important;
+}
+
+/* Links inside the Research page */
 body .post a,
 body .post a:link,
 body .post a:visited,
 body .post a:hover,
 body .post a:active,
 body .post a:focus {
-  color: #000000 !important;
+  color: var(--global-text-color, currentColor) !important;
   text-decoration-line: underline !important;
-  text-decoration-color: #000000 !important;
+  text-decoration-color: currentColor !important;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
-  
-details {
-  margin-top: 1.5rem;
-  margin-bottom: 3rem;
+
+/* Explicit dark-mode colors */
+html[data-theme="dark"] body .post a,
+html[data-theme="dark"] body .post a:link,
+html[data-theme="dark"] body .post a:visited,
+html[data-theme="dark"] body .post a:hover,
+html[data-theme="dark"] body .post a:active,
+html[data-theme="dark"] body .post a:focus,
+html[data-theme="dark"] details > summary {
+  color: #f5f5f5 !important;
+  text-decoration-color: #f5f5f5 !important;
 }
 
-summary {
-  cursor: pointer;
-  color: inherit !important;
-  font-family: "Times New Roman", Times, serif !important;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+html[data-theme="dark"] details > summary::marker {
+  color: #f5f5f5 !important;
 }
 
-summary:hover {
-  color: inherit !important;
-}
-  
 /* Font for the top navigation bar */
 body .navbar,
 body .navbar a,
@@ -90,7 +96,7 @@ body .search-overlay,
 body .search-overlay * {
   font-family: "Times New Roman", Times, serif !important;
 }
-  
+
 /* Times New Roman for the Research page */
 body .post,
 body .post *,
@@ -100,7 +106,7 @@ body .post-title {
   font-family: "Times New Roman", Times, serif !important;
 }
 
-/* Make the Research page text slightly larger */
+/* Larger Research page text */
 body .post {
   font-size: 18px !important;
 }
@@ -113,11 +119,11 @@ body .post li {
 
 
 
-## [Research Project Title]
+## Activation Steering for Clarification in LLMs
 
 **Role**: Researcher<br>
 **Period**: June 2026 – Present<br>
-**Advisor**: [Professor Ian G. Harris(https://ics.uci.edu/~iharris/)]<br>
+**Advisor**: [Professor Ian G. Harris](https://ics.uci.edu/~iharris/)<br>
 **Status**: In progress - I am currently analyzing experimental results and preparing to organize the work toward a research paper.
   
 ### Background
@@ -127,7 +133,40 @@ Large language models (LLMs) often receive ambiguous questions. Directly answeri
 <details markdown="1">
 <summary>View more details</summary>
 
+### My Work
 
+My work has focused on:
+1. **Clarification-Need Filtering and Data Preparation**
+
+I developed a staged pipeline to identify questions that genuinely require clarification, exclude cases that can be answered without resolving an ambiguity, retain examples centered on a single missing semantic dimension, and structure the remaining questions for subsequent analyses.
+
+2. **Regional Temperature Baskets and Their Potential to Explain Differences in Economic Exposure (e.g., Basis Risk)**
+
+I recorded model's different hidden representations and evaluated whether the resulting representations were sufficiently stable and distinguishable.
+
+3. **Controlled Activation-Steering Experiments**
+
+I designed and implemented multiple intervention designs to study how activation steering changes clarification behavior.
+   
+4. **Response Evaluation and Result Review**
+
+I developed an evaluation framework to systematically assess the quality and reliability of clarification behavior across steering experiments.
+
+<small><sup>1</sup> Dataset and source code will be available upon request.</small>
+
+### Current Progress
+
+I am currently conducting a systematic review of the experimental outputs and developing this work into a research paper under the guidance of Professor Harris.
+
+### Future Work
+
+Future work will:
+
+- Evaluate whether incorporating users' clarification responses improves the accuracy of subsequent model answers.
+
+- Compare the proposed approach with alternative methods for handling ambiguous questions while assessing its effects on overall model performance.
+
+- Extend the activation-steering approach to questions that require clarification of multiple pieces of information.
 
 </details>
 
@@ -164,15 +203,15 @@ The following questions summarize the main aspects of this research that I have 
 
 ### My Work
 
-My work has focused on four related components:
+My work has focused on four themes:
 1. **Prototyping Errors and Sensitivity Analysis for Temperature Measurement Data Fusion**
 2. **Regional Temperature Baskets and Their Potential to Explain Differences in Economic Exposure (e.g., Basis Risk)**
 3. **Seasonality and Temporal Dependence**
 4. **Gaussian Approximation and Tail Behavior of Regional Temperature Anomalies**
 
-I independently implemented all code used in these analyses and prepared the accompanying research report documenting the data construction, methodology, empirical analyses, results, and current progress.<sup>1</sup>
+I independently implemented all code used in these analyses and prepared the accompanying research report documenting the data construction, methodology, empirical analyses, results, and current progress.<sup>2</sup>
 
-<small><sup>1</sup> Source code and selected visualizations are available upon request.</small>
+<small><sup>2</sup> Source code and selected visualizations will be available upon request.</small>
 
 ### Current Progress
 
