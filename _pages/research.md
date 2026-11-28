@@ -115,13 +115,21 @@ body .post li {
 
 ## [Research Project Title]
 
-Write a short explanation of the research question, the motivation, your role, methods, and main findings.
+**Role**: Researcher<br>
+**Period**: June 2026 – Present<br>
+**Advisor**: [Professor Ian G. Harris(https://ics.uci.edu/~iharris/)]<br>
+**Status**: In progress - I am currently analyzing experimental results and preparing to organize the work toward a research paper.
+  
+### Background
 
-**Role:**  
-**Advisor or Lab:**  
-**Methods:**  
-**Results:**  
-**Status:** Completed or Ongoing
+Large language models (LLMs) often receive ambiguous questions. Directly answering such questions can force the model to commit to an interpretation that the user may not intend. This project studies whether activation steering can instead encourage an LLM to recognize missing information and ask a targeted clarification question before answering.
+
+<details markdown="1">
+<summary>View more details</summary>
+
+
+
+</details>
 
 <hr class="research-divider">
 
