@@ -18,8 +18,10 @@ details {
   margin-bottom: 3rem;
 }
 
+/* Keep the original expandable triangle */
 details > summary {
-  display: block;
+  display: list-item !important;
+  list-style: disclosure-closed !important;
   margin-bottom: 2.5rem;
   cursor: pointer;
   color: #000000 !important;
@@ -27,12 +29,22 @@ details > summary {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-  
-body main a,
-body main a:link,
-body main a:visited,
-body main a:hover,
-body main a:active {
+
+details[open] > summary {
+  list-style: disclosure-open !important;
+}
+
+details > summary::marker {
+  color: #000000 !important;
+}
+
+/* Black underlined links inside the page content */
+body .post a,
+body .post a:link,
+body .post a:visited,
+body .post a:hover,
+body .post a:active,
+body .post a:focus {
   color: #000000 !important;
   text-decoration-line: underline !important;
   text-decoration-color: #000000 !important;
