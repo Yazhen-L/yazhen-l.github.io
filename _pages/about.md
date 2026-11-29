@@ -150,7 +150,7 @@ I am currently working on research on ambiguity clarification in large language 
 
   <h2>Contact</h2>
 
-  <p>Email:</p>
+  <p>Email: yl11087@nyu.edu</p>
 </div>
 
 <script>
