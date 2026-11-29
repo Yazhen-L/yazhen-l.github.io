@@ -93,6 +93,14 @@ The platform is designed as an educational and exploratory tool. It allows users
 
 The platform combines dataset inspection, interactive visualization, customized regression-based prediction, model evaluation, and model explainability. It supports Linear Regression, Decision Tree, Random Forest, XGBoost, and Deep Learning models, with additional model comparison through PyCaret. The platform also uses SHAP to examine feature contributions and MLflow with DagsHub to record selected model-training experiments.
 
+## Demonstration Preview
+
+![Graduate Admission Prediction Platform demonstration](/assets/img/graduate-admission-demo.gif)
+
+<div class="caption">
+Short demonstration preview of the Graduate Admission Prediction Platform.
+</div>
+
 ## My Contributions
 
 **Role:** Project Leader
@@ -116,14 +124,6 @@ Exploratory analysis reports positive correlations between the target variable, 
 SHAP analysis identifies CGPA, GRE Score, and Letter of Recommendation strength among the strongest model-attributed contributors. The prepared PyCaret comparison identifies CatBoost Regressor as the best-performing model.
 
 These results describe empirical associations in the dataset and attribution patterns produced by the trained models. They do not establish causal effects or represent actual admissions decisions.
-
-## Demonstration Preview
-
-![Graduate Admission Prediction Platform demonstration](/assets/img/graduate-admission/graduate-admission-demo.gif)
-
-<div class="caption">
-Short demonstration preview of the Graduate Admission Prediction Platform.
-</div>
 
 ## Output Links
 
