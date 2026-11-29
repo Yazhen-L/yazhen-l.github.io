@@ -42,6 +42,17 @@
           </a>
         {% endif %}
 
+        {% if project.report_url %}
+          <a
+            href="{{ project.report_url }}"
+            class="project-card-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ↗ Project report
+          </a>
+        {% endif %}
+
         {% if project.code_url %}
           <a
             href="{{ project.code_url }}"
