@@ -4,7 +4,7 @@ title: Multi-Signal Fusion for Robust AI-Generated Text Detection
 description: An empirical study of combining lexical, statistical, and contextual signals for more robust AI-generated text detection under generator and domain shift.
 img: /assets/img/ai-human-detection-preview.png
 slides_url: "https://canva.link/h130g1j4wlxy2wx"
-code_url: "https://github.com/Hanyu-2811/NLP-final-project/tree/Yazhen-report"
+code_url: "https://github.com/Hanyu-2811/NLP-final-project/tree/waynes-version"
 importance: 3
 ---
 
@@ -81,14 +81,9 @@ The system combines word-choice patterns, statistical writing features, and cont
 
 ## My Contributions
 
-**Role:** Baseline Model Developer
+**Role:** Baseline Models Analyst and Co-author
 
-I was responsible for developing the two non-transformer baseline models used in the project:
-
-- a TF-IDF and Logistic Regression model based on word-use patterns;
-- a GPT-2-based statistical-feature model using perplexity and burstiness.
-
-I also contributed to comparing the behavior of these models under generator and domain shifts and to interpreting the results for the final presentation.
+I took part in the team’s brainstorming and ongoing discussions about how to compare the baseline models. Specifically, I analyzed their performance under generator and domain shifts, interpreted the patterns in the results, and wrote the section of the report covering the baseline models and their findings. For the final presentation, I was also responsible for the baseline-model section.
 
 ## Data and Evaluation
 
@@ -108,7 +103,7 @@ The project compared three base models:
 2. **Statistical-feature Logistic Regression**, which uses GPT-2-based perplexity and burstiness together with writing-style features;
 3. **Fine-tuned RoBERTa-base**, which captures contextual and semantic information.
 
-We then combined their predictions using several fusion strategies, including naive averaging, stacking, a signal-aware MLP gate, and a double-layer ensemble.
+Finally, we combined their predictions using several fusion strategies, including naive averaging, stacking, a signal-aware MLP gate, and a double-layer ensemble.
 
 ## Key Findings
 
@@ -116,27 +111,20 @@ The three models responded differently to changes in generators and domains. TF-
 
 The models also provided complementary information: TF-IDF captured word choice, the statistical model captured writing patterns, and RoBERTa captured contextual information.
 
-On held-out ChatGPT data, the signal-aware MLP gate improved Macro-F1 from `0.859` to `0.875`. In the final comparison, the simpler single-layer ensembles were more suitable for this task than the double-layer ensemble.
+On held-out ChatGPT data, the signal-aware MLP gate improved Macro-F1 from 0.859 to 0.875. In the final comparison, the simpler single-layer ensembles were more suitable for this task than the double-layer ensemble.
 
 ## Limitations
 
 The models were evaluated on selected benchmark datasets and specific generator and domain shifts. Their performance may therefore differ on newer language models, unseen writing styles, or real-world mixed-authorship documents.
 
-The double-layer ensemble also used less diverse component models, which may have limited the benefit of adding another fusion layer.
-
-## Project Output
+## Output Links
 
 The team also prepared a 9-page ACL-format course paper, which is not publicly distributed.
 
 The publicly available materials are:
 
-- the project slides;
-- the source code repository.
-
-## Output Links
-
 - [Project slides](https://canva.link/h130g1j4wlxy2wx)
-- [Source code](https://github.com/Hanyu-2811/NLP-final-project/tree/Yazhen-report)
+- [Source code](https://github.com/Hanyu-2811/NLP-final-project/tree/waynes-version)
 
 <script>
 document.title = "Yazhen Li | Multi-Signal Fusion for AI-Generated Text Detection";
