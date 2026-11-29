@@ -2,7 +2,7 @@
 layout: page
 title: Graduate Admission Prediction Platform
 description: An interactive Streamlit platform for exploring graduate-admission data, comparing regression models, and interpreting model-based admission estimates.
-img: /assets/img/graduate-admission/graduate-admission-demo.gif
+img: /assets/img/graduate-admission-demo.gif
 output_url: "https://graduate-university-admission-fullversion.streamlit.app/"
 code_url: "https://github.com/Yazhen-L/Graduate-University-Admission.FullVersion"
 importance: 1
@@ -95,11 +95,19 @@ The platform combines dataset inspection, interactive visualization, customized 
 
 ## Demonstration Preview
 
-![Graduate Admission Prediction Platform demonstration](/assets/img/graduate-admission-demo.gif)
+<video
+  controls
+  preload="metadata"
+  playsinline
+  style="width: 100%; max-width: 1000px; display: block; margin: 1.5rem 0 0.8rem;"
+>
+  <source src="/assets/img/graduate-admission-demo-detail.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
 
-<div class="caption">
-Short demonstration preview of the Graduate Admission Prediction Platform.
-</div>
+<p class="video-caption">
+  Demonstration of the Graduate Admission Prediction Platform.
+</p>
 
 ## My Contributions
 
