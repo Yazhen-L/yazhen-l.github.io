@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Graduate Admission Prediction Platform
+title: Graduate Admission Prediction Platform 🎓
 description: An interactive Streamlit platform for exploring graduate-admission data, comparing regression models, and interpreting model-based admission estimates.
 img: /assets/img/graduate-admission-demo.gif
 output_url: "https://graduate-university-admission-fullversion.streamlit.app/"
