@@ -1,21 +1,30 @@
 ---
 layout: page
-title: project 3 with very long name
-description: a project that redirects to another website
-img: assets/img/7.jpg
-redirect: https://www.wikipedia.org/
+title: Multi-Signal Fusion for Robust AI-Generated Text Detection
+description: An empirical study of combining lexical, statistical, and contextual signals for more robust AI-generated text detection under generator and domain shift.
+img: /assets/img/ai-human-detection-preview.png
+slides_url: "https://canva.link/h130g1j4wlxy2wx"
+code_url: "https://github.com/Hanyu-2811/NLP-final-project/tree/Yazhen-report"
 importance: 3
-category: work
 ---
 
 <style>
+body #navbar,
+body #navbar .navbar-brand,
+body #navbar .navbar-nav,
+body #navbar .nav-link,
+body #navbar .navbar-toggler,
+body #navbar button,
+body #navbar span {
+  font-family: "Times New Roman", Times, serif !important;
+}
+
 body .post,
 body .post *,
 body .post-header,
 body .post-header *,
 body .post-title,
-body .navbar-brand,
-body .nav-link,
+body .post-description,
 body footer,
 body footer * {
   font-family: "Times New Roman", Times, serif !important;
@@ -24,78 +33,111 @@ body footer * {
 body .post {
   font-size: 18px !important;
 }
+
+body .post-header .post-description,
+body .post-description {
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
+
+body .post article p,
+body .post article li {
+  font-size: 18px !important;
+  line-height: 1.7 !important;
+}
+
+body .post article h2 {
+  margin-top: 3.5rem !important;
+  margin-bottom: 1.2rem !important;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.35));
+  line-height: 1.3;
+}
+
+body .post article h2:first-of-type {
+  margin-top: 2rem !important;
+  padding-top: 0;
+  border-top: none;
+}
+
+body .post article a,
+body .post article a:link,
+body .post article a:visited,
+body .post article a:hover,
+body .post article a:active {
+  color: var(--global-text-color, currentColor) !important;
+  text-decoration: underline !important;
+  text-decoration-color: currentColor !important;
+  text-underline-offset: 3px;
+}
 </style>
 
+## Overview
 
+As language models improve, AI-generated text can increasingly resemble human writing. In this project, we studied whether combining different types of evidence could make AI-generated text detection more reliable.
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+The system combines word-choice patterns, statistical writing features, and contextual representations. We evaluated the models not only on familiar test data, but also when the text came from an unseen generator or domain.
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+## My Contributions
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+**Role:** Baseline Model Developer
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
+I was responsible for developing the two non-transformer baseline models used in the project:
 
-You can also put regular text between your rows of images.
-Say you wanted to write a little bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+- a TF-IDF and Logistic Regression model based on word-use patterns;
+- a GPT-2-based statistical-feature model using perplexity and burstiness.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
+I also contributed to comparing the behavior of these models under generator and domain shifts and to interpreting the results for the final presentation.
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+## Data and Evaluation
 
-{% raw %}
+We evaluated the detectors on three benchmarks with increasing levels of diversity:
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
+- **Controlled:** texts from GPT-4o-mini across essay, Wikipedia, and news domains;
+- **HC3:** conversational responses generated by ChatGPT-based systems;
+- **M4:** texts from multiple generators and domains, including academic, conversational, encyclopedic, and instructional writing.
 
-{% endraw %}
+The evaluation used accuracy, precision, recall, AI-class F1, Macro-F1, and ROC-AUC. Macro-F1 was used as the primary metric. We also tested cross-generator and cross-domain generalization by holding out generators or domains during evaluation.
+
+## Model Design
+
+The project compared three base models:
+
+1. **TF-IDF with Logistic Regression**, which captures lexical patterns and word-use differences;
+2. **Statistical-feature Logistic Regression**, which uses GPT-2-based perplexity and burstiness together with writing-style features;
+3. **Fine-tuned RoBERTa-base**, which captures contextual and semantic information.
+
+We then combined their predictions using several fusion strategies, including naive averaging, stacking, a signal-aware MLP gate, and a double-layer ensemble.
+
+## Key Findings
+
+The three models responded differently to changes in generators and domains. TF-IDF was often stronger under generator shift, while the statistical features were more stable under some domain shifts.
+
+The models also provided complementary information: TF-IDF captured word choice, the statistical model captured writing patterns, and RoBERTa captured contextual information.
+
+On held-out ChatGPT data, the signal-aware MLP gate improved Macro-F1 from `0.859` to `0.875`. In the final comparison, the simpler single-layer ensembles were more suitable for this task than the double-layer ensemble.
+
+## Limitations
+
+The models were evaluated on selected benchmark datasets and specific generator and domain shifts. Their performance may therefore differ on newer language models, unseen writing styles, or real-world mixed-authorship documents.
+
+The double-layer ensemble also used less diverse component models, which may have limited the benefit of adding another fusion layer.
+
+## Project Output
+
+The team also prepared a 9-page ACL-format course paper, which is not publicly distributed.
+
+The publicly available materials are:
+
+- the project slides;
+- the source code repository.
+
+## Output Links
+
+- [Project slides](https://canva.link/h130g1j4wlxy2wx)
+- [Source code](https://github.com/Hanyu-2811/NLP-final-project/tree/Yazhen-report)
+
+<script>
+document.title = "Yazhen Li | Multi-Signal Fusion for AI-Generated Text Detection";
+</script>
