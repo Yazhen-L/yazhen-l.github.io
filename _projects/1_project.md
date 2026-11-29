@@ -99,9 +99,17 @@ Graduate admission outcomes are associated with multiple applicant attributes, i
 
 The platform is designed as an educational and exploratory tool. It allows users to examine the dataset, compare regression models, generate customized predictions, and investigate how different features influence model outputs.
 
-## Analytical Scope
+## My Contributions
 
-The platform combines dataset inspection, interactive visualization, customized regression-based prediction, model evaluation, and model explainability. It supports Linear Regression, Decision Tree, Random Forest, XGBoost, and Deep Learning models, with additional model comparison through PyCaret. The platform also uses SHAP to examine feature contributions and MLflow with DagsHub to record selected model-training experiments.
+**Role:** Project Leader
+
+As project leader, I directed the team's planning and execution by assigning responsibilities, setting internal deadlines, monitoring progress, and ensuring that each module was completed and integrated on schedule.
+
+From a technical standpoint, my work extended beyond model development to include data selection, workflow design, interface development, integration of the team's separate sections into a unified application, and deployment.
+
+- I helped identify a more comprehensive admissions dataset and established a collaborative workflow combining Streamlit development with a shared Google Colab workspace.
+- I designed and implemented the Introduction section and expanded the Prediction section with additional regression models, Deep Learning, PyCaret-based comparison, evaluation metrics, and user-input summaries.
+- I integrated the team members' modules into the final application, refined the interface, contributed to deployment troubleshooting, and led the final demonstration.
 
 ## Demonstration Preview
 
@@ -122,17 +130,9 @@ The platform combines dataset inspection, interactive visualization, customized 
   Demonstration of the Graduate Admission Prediction Platform.
 </p>
 
-## My Contributions
+## Analytical Scope
 
-**Role:** Project Leader
-
-As project leader, I directed the team's planning and execution by assigning responsibilities, setting internal deadlines, monitoring progress, and ensuring that each module was completed and integrated on schedule.
-
-From a technical standpoint, my work extended beyond model development to include data selection, workflow design, interface development, integration of the team's separate sections into a unified application, and deployment.
-
-- I helped identify a more comprehensive admissions dataset and established a collaborative workflow combining Streamlit development with a shared Google Colab workspace.
-- I designed and implemented the Introduction section and expanded the Prediction section with additional regression models, Deep Learning, PyCaret-based comparison, evaluation metrics, and user-input summaries.
-- I integrated the team members' modules into the final application, refined the interface, contributed to deployment troubleshooting, and led the final demonstration.
+The platform combines dataset inspection, interactive visualization, customized regression-based prediction, model evaluation, and model explainability. It supports Linear Regression, Decision Tree, Random Forest, XGBoost, and Deep Learning models, with additional model comparison through PyCaret. The platform also uses SHAP to examine feature contributions and MLflow with DagsHub to record selected model-training experiments.
 
 ## Technical Implementation
 
