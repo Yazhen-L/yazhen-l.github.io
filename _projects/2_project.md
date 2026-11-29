@@ -165,8 +165,8 @@ Potential next steps include validating the system on representative real-world 
 
 ## Output Links
 
-- [Final audit report]({{ '/assets/pdf/Final-Audit-Report.pdf' | relative_url }})
-- [Project repository](https://github.com/Yazhen-L/Fairness-Audit-of-HCR-Survival-Prediction)
+- [Final Audit Report]({{ '/assets/pdf/Final-Audit-Report.pdf' | relative_url }})
+- [Project Repository](https://github.com/Yazhen-L/Fairness-Audit-of-HCR-Survival-Prediction)
 
 <script>
 document.title = "Yazhen Li | Fairness Audit of HCT Survival Prediction";
