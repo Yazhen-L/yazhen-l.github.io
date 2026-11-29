@@ -47,10 +47,20 @@ body .post article .caption {
   text-align: center;
 }
   
-  body .post-description,
-body .card-text {
+/* Project overview card description */
+body .post .projects .card-body .card-text,
+body .projects .card-body .card-text,
+body .projects .card-body .card-text * {
   font-family: "Times New Roman", Times, serif !important;
-  font-size: 18px !important;
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
+
+/* Project overview page subtitle */
+body .post .post-description {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 20px !important;
   font-weight: 400 !important;
   line-height: 1.6 !important;
 }
@@ -101,7 +111,7 @@ The platform combines dataset inspection, interactive visualization, customized 
   playsinline
   style="width: 100%; max-width: 1000px; display: block; margin: 1.5rem 0 0.8rem;"
 >
-  <source src="/assets/img/graduate-admission-demo-detail.mp4" type="video/mp4">
+  <source src="/assets/img/graduate-admission-demo-detail.mov" type="video/mov">
   Your browser does not support the video tag.
 </video>
 
