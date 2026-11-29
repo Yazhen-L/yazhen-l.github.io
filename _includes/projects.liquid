@@ -32,6 +32,17 @@
           ▷ View project details
         </a>
 
+        {% if project.slides_url %}
+          <a
+            href="{{ project.slides_url }}"
+            class="project-card-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ↗ Project slides
+          </a>
+        {% endif %}
+
         {% if project.report_url %}
           <a
             href="{{ project.report_url }}"
