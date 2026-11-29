@@ -1,0 +1,58 @@
+<div class="col">
+  <div class="card h-100 hoverable project-card">
+
+    {% if project.img %}
+      <img
+        src="{{ project.img | relative_url }}"
+        alt="{{ project.title }} preview"
+        class="project-card-image"
+      >
+    {% endif %}
+
+    <div class="card-body">
+      <h2 class="card-title">
+        <a
+          href="{{ project.url | relative_url }}"
+          class="project-title-link"
+        >
+          {{ project.title }}
+        </a>
+      </h2>
+
+      <p class="card-text">
+        {{ project.description }}
+      </p>
+
+      <div class="project-card-links">
+        <a
+          href="{{ project.url | relative_url }}"
+          class="project-card-link"
+        >
+          ▷ View project details
+        </a>
+
+        {% if project.output_url %}
+          <a
+            href="{{ project.output_url }}"
+            class="project-card-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ↗ Live platform
+          </a>
+        {% endif %}
+
+        {% if project.code_url %}
+          <a
+            href="{{ project.code_url }}"
+            class="project-card-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ↗ Source code
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
