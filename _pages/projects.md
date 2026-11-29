@@ -95,3 +95,7 @@ body .projects a {
     {% endfor %}
   </div>
 </div>
+
+<script>
+document.title = "Yazhen Li | Projects";
+</script>
