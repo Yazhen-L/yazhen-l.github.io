@@ -1,14 +1,24 @@
 ---
 layout: page
 title: Fairness Audit of Hematopoietic Cell Transplantation Survival Prediction
-description: An audit of subgroup ranking performance, threshold-based error disparities, and hard-case capture in a post-transplant event-free survival risk-scoring system.
+description: An audit of how a post-transplant event-free survival risk score performs across racial groups under ranking and top-k decision criteria.
 img: /assets/img/hct-survival-audit-preview.png
-report_url: "https://github.com/Yazhen-L/Final-Project-Responsible-Data-Science"
-code_url: "https://github.com/Yazhen-L/Final-Project-Responsible-Data-Science"
+report_url: "/assets/pdf/Final-Audit-Report.pdf"
+code_url: "https://github.com/Yazhen-L/Fairness-Audit-of-HCR-Survival-Prediction"
 importance: 2
 ---
 
 <style>
+body #navbar,
+body #navbar .navbar-brand,
+body #navbar .navbar-nav,
+body #navbar .nav-link,
+body #navbar .navbar-toggler,
+body #navbar button,
+body #navbar span {
+  font-family: "Times New Roman", Times, serif !important;
+}
+
 body .post,
 body .post *,
 body .post-header,
@@ -22,6 +32,13 @@ body footer * {
 
 body .post {
   font-size: 18px !important;
+}
+
+body .post-header .post-description,
+body .post-description {
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
 }
 
 body .post article p,
@@ -53,12 +70,6 @@ body .post article a:active {
   text-decoration: underline !important;
   text-decoration-color: currentColor !important;
   text-underline-offset: 3px;
-}
-
-.audit-note {
-  font-size: 16px !important;
-  line-height: 1.6 !important;
-  opacity: 0.85;
 }
 </style>
 
@@ -93,19 +104,13 @@ Because missed high-risk patients may experience delayed recognition or support,
 
 ## Data and Methodology
 
-The analysis uses the Kaggle Equity Post-HCT Survival Predictions dataset. The dataset contains 59 recipient- and donor-related variables, including demographic, clinical, transplant, treatment, and HLA-matching attributes.
+The analysis uses the Kaggle Equity Post-HCT Survival Predictions dataset, which contains 59 recipient- and donor-related variables covering demographic, clinical, transplant, treatment, and HLA-matching information. The outcomes are represented by `efs`, an event indicator, and `efs_time`, the time to event-free survival or censoring in months.
 
-The outcomes are represented by `efs`, an event indicator, and `efs_time`, the time to event-free survival or censoring in months.
+The dataset is synthetically generated using SurvivalGAN based on a large real-world cohort. Its equal representation across racial categories supports controlled subgroup analysis, but may not reflect real-world racial prevalence, measurement noise, or missingness mechanisms.
 
-The dataset is synthetically generated using SurvivalGAN based on a large real-world cohort. Its equal representation across racial categories supports controlled subgroup analysis, but it does not reproduce real-world racial prevalence, measurement noise, or missingness mechanisms.
+The audited pipeline combines missing-value handling, HLA-matching feature engineering, out-of-fold survival-target construction, CatBoost and LightGBM models, and a rank-based weighted ensemble. Ranking performance is evaluated using a stratified Concordance Index, while operational fairness is assessed under a top-20% high-risk threshold using TPR, FPR, and FNR.
 
-The audited pipeline includes missing-value handling, HLA-matching feature engineering, out-of-fold survival-target construction, CatBoost and LightGBM regression models, and a rank-based weighted ensemble.
-
-Ranking performance is evaluated using a stratified Concordance Index. The final score is calculated as the mean subgroup C-index minus the standard deviation of subgroup C-index values.
-
-Operational fairness is evaluated under a top-20% policy, in which the highest-scoring 20% of patients are classified as high risk. The audit compares TPR, FPR, and FNR across racial groups.
-
-The analysis also uses stratified bootstrap resampling to estimate 95% confidence intervals. Hard cases are defined as patients with an observed event and an `efs_time` of no more than 3.389 months.
+Stratified bootstrap resampling is used to estimate 95% confidence intervals. In this audit, hard cases are defined as patients with an observed event and an `efs_time` of no more than 3.389 months. Hard-case capture refers to the proportion of these cases assigned to the top-20% high-risk group.
 
 ## Key Findings
 
@@ -160,8 +165,8 @@ Potential next steps include validating the system on representative real-world 
 
 ## Output Links
 
-- [Final audit report](https://github.com/Yazhen-L/Final-Project-Responsible-Data-Science)
-- [Source code](https://github.com/Yazhen-L/Final-Project-Responsible-Data-Science)
+- [Final audit report]({{ '/assets/pdf/Final-Audit-Report.pdf' | relative_url }})
+- [Project repository](https://github.com/Yazhen-L/Fairness-Audit-of-HCR-Survival-Prediction)
 
 <script>
 document.title = "Yazhen Li | Fairness Audit of HCT Survival Prediction";
