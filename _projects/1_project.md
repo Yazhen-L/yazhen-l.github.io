@@ -9,6 +9,51 @@ importance: 1
 ---
 
 <style>
+  /* Improve spacing between major sections */
+body .post article h2 {
+  margin-top: 3.5rem !important;
+  margin-bottom: 1.2rem !important;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--global-divider-color, rgba(128, 128, 128, 0.35));
+  line-height: 1.3;
+}
+
+/* Do not add a separator above the first section */
+body .post article h2:first-of-type {
+  margin-top: 2rem !important;
+  padding-top: 0;
+  border-top: none;
+}
+
+body .post article p {
+  margin-bottom: 1.4rem !important;
+  line-height: 1.7 !important;
+}
+
+body .post article ul {
+  margin-top: 0.8rem !important;
+  margin-bottom: 1.8rem !important;
+}
+
+body .post article li {
+  margin-bottom: 0.6rem !important;
+  line-height: 1.6 !important;
+}
+
+body .post article .caption {
+  margin-top: 0.8rem;
+  margin-bottom: 2rem;
+  font-size: 0.9em;
+  text-align: center;
+}
+  
+  body .post-description,
+body .card-text {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
 body .post,
 body .post *,
 body .post-header,
