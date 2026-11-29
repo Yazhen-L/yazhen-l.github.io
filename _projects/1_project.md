@@ -111,7 +111,10 @@ The platform combines dataset inspection, interactive visualization, customized 
   playsinline
   style="width: 100%; max-width: 1000px; display: block; margin: 1.5rem 0 0.8rem;"
 >
-  <source src="/assets/img/graduate-admission-demo-detail.mov" type="video/quicktime">
+  <source
+    src="/assets/img/graduate-admission-demo-detail.mp4"
+    type="video/mp4"
+  >
   Your browser does not support the video tag.
 </video>
 
