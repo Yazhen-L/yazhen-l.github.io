@@ -1,9 +1,11 @@
 ---
 layout: page
-title: A
-description: XXX
+title: Graduate Admission Prediction Platform
+description: An interactive Streamlit platform for exploring graduate-admission data, comparing regression models, and interpreting model-based admission estimates.
+img: /assets/img/graduate-admission/graduate-admission-demo.gif
+output_url: "https://graduate-university-admission-fullversion.streamlit.app/"
+code_url: "https://github.com/Yazhen-L/Graduate-University-Admission.FullVersion"
 importance: 1
-category: projects
 ---
 
 <style>
@@ -22,99 +24,63 @@ body footer * {
 body .post {
   font-size: 18px !important;
 }
-</style>
 
+body .post a,
+body .post a:link,
+body .post a:visited,
+body .post a:hover,
+body .post a:active,
+body .post a:focus {
+  color: var(--global-text-color, currentColor) !important;
+  text-decoration: underline !important;
+  text-decoration-color: currentColor !important;
+  text-underline-offset: 3px;
+}
+</style>
 
 ## Overview
 
-XXX
+Graduate admission outcomes are associated with multiple applicant attributes, including undergraduate performance, statements of purpose, recommendation letters, and so on.
 
-## My Contribution
+The platform is designed as an educational and exploratory tool. It allows users to examine the dataset, compare regression models, generate customized predictions, and investigate how different features influence model outputs.
 
-- XXX
-- XXX
-- XXX
-- XXX
+## Analytical Scope
 
-## Results
+The platform combines dataset inspection, interactive visualization, customized regression-based prediction, model evaluation, and model explainability. It supports Linear Regression, Decision Tree, Random Forest, XGBoost, and Deep Learning models, with additional model comparison through PyCaret. The platform also uses SHAP to examine feature contributions and MLflow with DagsHub to record selected model-training experiments.
 
-XXX
+## My Contributions
 
-<div class="links">
-  <a href="/assets/pdf/ambiguity-report.pdf" class="btn btn-sm z-depth-0">
-    Report
-  </a>
+**Role:** Project Leader
 
-  <a href="https://github.com/your-collaborator/project-name"
-     class="btn btn-sm z-depth-0">
-    Code
-  </a>
-</div>
+As project leader, I directed the team's planning and execution by assigning responsibilities, setting internal deadlines, monitoring progress, and ensuring that each module was completed and integrated on schedule.
 
-```
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+From a technical standpoint, my work extended beyond model development to include data selection, workflow design, interface development, integration of the team's separate sections into a unified application, and deployment.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
+- I helped identify a more comprehensive admissions dataset and established a collaborative workflow combining Streamlit development with a shared Google Colab workspace.
+- I designed and implemented the Introduction section and expanded the Prediction section with additional regression models, Deep Learning, PyCaret-based comparison, evaluation metrics, and user-input summaries.
+- I integrated the team members' modules into the final application, refined the interface, contributed to deployment troubleshooting, and led the final demonstration.
+
+## Technical Implementation
+
+The application was implemented in Python with Streamlit. pandas and NumPy were used for data processing; Matplotlib, Seaborn, Plotly, and AgGrid for visualization; scikit-learn, XGBoost, PyTorch, and PyCaret for modeling; SHAP for model explainability; and MLflow with DagsHub for experiment tracking.
+
+## Results and Insights
+
+Exploratory analysis reports positive correlations between the target variable, `Chance of Admit`, and CGPA (0.88), GRE Score (0.81), and TOEFL Score (0.79).
+
+SHAP analysis identifies CGPA, GRE Score, and Letter of Recommendation strength among the strongest model-attributed contributors. The prepared PyCaret comparison identifies CatBoost Regressor as the best-performing model.
+
+These results describe empirical associations in the dataset and attribution patterns produced by the trained models. They do not establish causal effects or represent actual admissions decisions.
+
+## Demonstration Preview
+
+![Graduate Admission Prediction Platform demonstration](/assets/img/graduate-admission/graduate-admission-demo.gif)
+
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
+Short demonstration preview of the Graduate Admission Prediction Platform.
 </div>
 
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+## Output Links
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-# {% endraw %}
-
+- [View Live Platform](https://graduate-university-admission-fullversion.streamlit.app/)
+- [View Source Code](https://github.com/Yazhen-L/Graduate-University-Admission.FullVersion)
