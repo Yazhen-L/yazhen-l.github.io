@@ -9,6 +9,13 @@ horizontal: false
 ---
 
 <style>
+  body .post-description,
+body .card-text {
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+}
   .project-card-image {
   width: 100%;
   height: auto;
