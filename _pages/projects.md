@@ -9,6 +9,39 @@ horizontal: false
 ---
 
 <style>
+  .project-card-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin-top: 1.2rem;
+}
+
+.project-card-link {
+  color: var(--global-text-color, currentColor) !important;
+  text-decoration: underline !important;
+  text-decoration-color: currentColor !important;
+  text-underline-offset: 3px;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 16px;
+}
+
+.project-card-link:hover {
+  color: var(--global-text-color, currentColor) !important;
+  opacity: 0.7;
+}
+
+.project-title-link {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+  
 body .post,
 body .post *,
 body .projects,
