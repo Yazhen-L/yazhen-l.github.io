@@ -229,3 +229,8 @@ Future work will:
 - Conduct an empirical analysis, primarily co-advised by Dr. Mordecai, to estimate realized spread volatility and evaluate basis risk and hedging performance. This analysis will consider node-specific DAM–RT and TBx positions, as well as spreads across nodal baskets and seasonal strips, conditional on market-implied heat rates.
 
 </details>
+
+
+<script>
+document.title = "Yazhen Li | Research";
+</script>
