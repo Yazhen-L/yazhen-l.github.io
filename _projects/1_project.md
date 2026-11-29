@@ -150,3 +150,7 @@ These results describe empirical associations in the dataset and attribution pat
 
 - [View Live Platform](https://graduate-university-admission-fullversion.streamlit.app/)
 - [View Source Code](https://github.com/Yazhen-L/Graduate-University-Admission.FullVersion)
+
+<script>
+document.title = "Yazhen Li | Graduate Admission Prediction Platform";
+</script>
