@@ -181,7 +181,7 @@ Weather variation can affect electricity demand and create financial exposure th
 **Role:** Researcher<br>
 **Period:** October 2025 – Present<br>
 **Affiliation:** [RiskEcon<sup>®</sup> Lab at NYU](https://wp.nyu.edu/riskeconlab/)<br>
-**Advisors:** [Dr. David K. A. Mordecai](https://riskeconomicsinc.com/david-k-a-mordecai/), [Dr. Gabriel Provencher Langlois](https://gabrielpl.com/), and [Dr. Christoph Graf](https://policyintegrity.org/about/bio/christoph-graf)<br>
+**Advisors:** [Dr. David K. A. Mordecai](https://wp.nyu.edu/riskeconlab/leadership/david-k-a-mordecai/), [Dr. Gabriel Provencher Langlois](https://gabrielpl.com/), and [Dr. Christoph Graf](https://policyintegrity.org/about/bio/christoph-graf)<br>
 **Status:** In progress - I am currently working under the guidance of my advisors toward co-authoring research papers.
 
 <details markdown="1">
